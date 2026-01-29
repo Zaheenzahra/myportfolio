@@ -1,0 +1,385 @@
+/* =========================
+   Global Styles
+========================= */
+
+body {
+    padding-top: 70px;
+    background-color: #FFFFFF;
+    color: #0F172A;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #0284C7 0%,
+        #0F172A 100%
+    );
+}
+
+.hero h1,
+.hero p {
+    color: #FFFFFF;
+}
+
+.hero span {
+    color: #F59E0B;
+}
+
+.hero-text {
+    max-width: 720px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.btn-primary {
+    background-color: #0284C7;
+    border-color: #0284C7;
+}
+
+.btn-primary:hover {
+    background-color: #0369A1;
+    border-color: #0369A1;
+}
+
+.btn-outline-light:hover {
+    color: #0284C7;
+}
+
+/* =========================
+   Sections
+========================= */
+
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #0F172A;
+}
+
+/* Light background sections */
+.section.bg-light {
+    background-color: #F1F5F9;
+}
+
+/* Dark sections override */
+.section.bg-dark {
+    background-color: #0F172A !important;
+    color: #FFFFFF;
+}
+
+/* =========================
+   About Section
+========================= */
+
+.about-quote {
+    font-size: 1.2rem;
+    color: #0284C7;
+}
+
+.about-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.about-list li {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.about-img {
+    max-width: 90%;
+}
+
+/* =========================
+   Skills
+========================= */
+
+.skill-box {
+    background-color: #0284C7;
+    color: #FFFFFF;
+    padding: 14px 18px;
+    border-radius: 999px;
+    font-weight: 500;
+    transition: transform 0.2s ease;
+}
+
+.skill-box:hover {
+    transform: translateY(-4px);
+}
+
+/* =========================
+   Projects
+========================= */
+
+.project-card {
+    border: none;
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.1);
+}
+
+.project-card h5 {
+    color: #0F172A;
+}
+
+.project-card p {
+    color: #475569;
+}
+
+/* =========================
+   Footer
+========================= */
+
+footer {
+    background-color: #0F172A;
+    color: #FFFFFF;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 90vh;
+        text-align: center;
+    }
+}
+
+/* =========================
+   Navbar Styling
+========================= */
+
+.custom-navbar {
+    background-color: #0F172A;
+    padding: 16px 0;
+    transition: background-color 0.3s ease;
+}
+
+/* Brand */
+.custom-navbar .navbar-brand {
+    color: #FFFFFF;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.custom-navbar .navbar-brand:hover {
+    color: #F59E0B;
+}
+
+/* Nav links */
+.custom-navbar .nav-link {
+    color: #FFFFFF;
+    font-weight: 500;
+    margin-left: 15px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Hover & Active */
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: #0284C7;
+}
+
+/* Underline animation */
+.custom-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background-color: #0284C7;
+    transition: width 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+/* Mobile menu button */
+.custom-navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.custom-navbar .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* =========================
+   WhatsApp Floating Button
+========================= */
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 58px;
+    height: 58px;
+    background-color: #25D366;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    z-index: 999;
+    transition: all 0.35s ease;
+}
+
+/* Hover (matched with Ocean Blue) */
+.whatsapp-float:hover {
+    background-color: #0284C7;
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 14px 30px rgba(2,132,199,0.4);
+}
+
+/* Tooltip */
+.whatsapp-tooltip {
+    position: absolute;
+    right: 70px;
+    background-color: #0F172A;
+    color: #FFFFFF;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(5px);
+    transition: all 0.3s ease;
+}
+
+/* Tooltip show on hover */
+.whatsapp-float:hover .whatsapp-tooltip {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================
+   Experience Section
+========================= */
+
+#experience {
+    background-color: #F1F5F9; /* same as other light sections */
+}
+
+#experience h2.section-title {
+    color: #0F172A;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+#experience h5 {
+    color: #0284C7; /* match skill boxes hover color */
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#experience p.text-muted {
+    color: #475569; /* softer grey for secondary text */
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+#experience ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 20px;
+}
+
+#experience ul li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+    color: #0F172A;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+#experience ul li:hover {
+    color: #0284C7; /* subtle hover color effect */
+    transform: translateX(5px);
+}
+
+/* Optional: fade-in animation for each experience item */
+#experience .mt-4 > * {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s forwards;
+}
+
+#experience .mt-4 > *:nth-child(1) { animation-delay: 0.1s; }
+#experience .mt-4 > *:nth-child(2) { animation-delay: 0.2s; }
+#experience .mt-4 > *:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   Demo Gallery
+========================= */
+
+#demos iframe {
+    border-radius: 12px 12px 0 0;
+}
+
+#demos .badge {
+    font-size: 0.75rem;
+    padding: 6px 10px;
+    border-radius: 999px;
+}
+
+#demos .card-body {
+    padding: 18px;
+}
+
+#demos .card h6 {
+    color: #0F172A;
+    margin-bottom: 4px;
+}
+
+/* =========================
+   Mobile Video Preview
+
+/* Mobile Demo Video Container */
+.mobile-video-wrapper {
+    width: 100%;
+    max-width: 380px;        /* Mobile-like width */
+    height: 680px;          /* Tall like phone screen */
+    margin: 0 auto;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.25);
+    position: relative;
+}
+
+/* Video Styling */
+.mobile-video-wrapper video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;     /* Show full video (no cutting) */
+    display: block;
+    background: #000;
+}
+
