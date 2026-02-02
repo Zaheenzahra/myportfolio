@@ -563,4 +563,6 @@ footer {
     }
 }
 
-
+.about-img {
+    border-radius: 24px;   /* controls how round the edges are */
+}
