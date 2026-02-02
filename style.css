@@ -336,6 +336,66 @@ footer {
 }
 
 /* =========================
+   Experience Cards
+========================= */
+
+.experience-card {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 22px;
+    height: 100%;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 36px rgba(2, 132, 199, 0.2);
+}
+
+.experience-card h5 {
+    color: #0284C7;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.experience-meta {
+    font-size: 0.85rem;
+    color: #64748B;
+    display: block;
+    margin-bottom: 14px;
+}
+
+.experience-card ul {
+    padding-left: 1.1rem;
+    margin-bottom: 0;
+}
+
+.experience-card ul li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    color: #0F172A;
+}
+
+/* Mobile polish */
+@media (max-width: 576px) {
+
+    .experience-card {
+        padding: 20px;
+    }
+
+    .experience-card h5 {
+        font-size: 1rem;
+    }
+
+    .experience-card ul li {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* =========================
    Demo Gallery
 ========================= */
 
@@ -382,4 +442,125 @@ footer {
     display: block;
     background: #000;
 }
+
+/* =========================
+   MOBILE OPTIMIZATION
+========================= */
+
+@media (max-width: 576px) {
+
+    /* -------- Global spacing -------- */
+    .section {
+        padding: 60px 0;
+    }
+
+    p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    /* -------- Navbar -------- */
+    .custom-navbar {
+        padding: 12px 0;
+    }
+
+    .custom-navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    /* -------- Hero Section -------- */
+    .hero {
+        min-height: auto;
+        padding: 120px 0 80px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 1.9rem;
+        line-height: 1.3;
+    }
+
+    .hero-text {
+        font-size: 0.95rem;
+        max-width: 100%;
+    }
+
+    .hero .btn {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    /* -------- About Section -------- */
+    .about-img {
+        max-width: 75%;
+        margin-bottom: 20px;
+    }
+
+    .about-quote {
+        font-size: 1rem;
+    }
+
+    .about-list li {
+        font-size: 0.95rem;
+    }
+
+    /* -------- Section Titles -------- */
+    .section-title {
+        font-size: 1.7rem;
+        text-align: center;
+    }
+
+    /* -------- Skills -------- */
+    .skill-box {
+        font-size: 0.85rem;
+        padding: 10px 14px;
+    }
+
+    /* -------- Experience -------- */
+    #experience h5 {
+        font-size: 1rem;
+        margin-top: 24px;
+    }
+
+    #experience ul li {
+        font-size: 0.95rem;
+    }
+
+    /* -------- Projects -------- */
+    .project-card {
+        border-radius: 14px;
+    }
+
+    /* -------- Demo Videos -------- */
+    .mobile-video-wrapper {
+        max-width: 300px;
+        height: 520px; /* reduced for mobile */
+        border-radius: 18px;
+    }
+
+    /* -------- Contact -------- */
+    #contact p {
+        font-size: 0.95rem;
+    }
+
+    #contact .btn {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    /* -------- WhatsApp Button -------- */
+    .whatsapp-float {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .whatsapp-tooltip {
+        display: none;
+    }
+}
+
 
